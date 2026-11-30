@@ -138,7 +138,10 @@ pre-submit-check.sh repo --session <builder.jsonl> --kit <kit>: TẤT CẢ PASS.
 - KHÔNG nộp (theo brief — coordinator làm).
 
 ## Commit
-(to fill after push)
+- 42d7ebf "SALTEMBER v9: fresh build, 5 v8 nits + X move fixed, canon run,
+  4 real renders" — 23 files, pushed to origin main, verified by
+  `git ls-remote origin main` = 42d7ebf8db004ddec5c13c46af88c358f3f26868.
+- Repo: https://github.com/ngockhanh973/best-pirate-game-20261130-1000-v9
 - KHÔNG nộp, KHÔNG chấm GLM (theo brief — coordinator làm).
 
 ## TODO / notes for the coordinator
